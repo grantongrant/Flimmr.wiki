@@ -8,4 +8,8 @@ Flimmr, a Flickr clone, is ...
 
 List of features needed for the minimum viable product, MVP
 
+## [Database Schema](https://github.com/grantongrant/Flimmr/wiki/Database-Schema)
+
+Schema of the PostgresQL database
+
 
