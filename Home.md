@@ -5,3 +5,7 @@ This example will be based off of [Flickr](Flickr.com).
 Flimmr, a Flickr clone, is ...
 
 ## [Feature List](https://github.com/grantongrant/Flimmr/wiki/MVP-Feature-List)
+
+List of features needed for the minimum viable product, MVP
+
+
