@@ -1,1 +1,1 @@
-Welcome to the react-project wiki!
+# Welcome to Flimmr: a React Project wiki!
