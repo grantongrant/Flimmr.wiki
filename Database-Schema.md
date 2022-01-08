@@ -31,3 +31,13 @@
 | comment     | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+## albums
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| title       | varchar   | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
