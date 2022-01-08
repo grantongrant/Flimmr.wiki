@@ -1,6 +1,6 @@
 # Welcome to Flimmr: a React Project wiki!
 
-Hei! Now you know how to greet people in Norwegian
+Hei! Now you know how to greet people in Norwegian.
 
 This example will be based off of [Flickr](Flickr.com).
 
