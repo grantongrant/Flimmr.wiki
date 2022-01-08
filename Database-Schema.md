@@ -15,15 +15,13 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
-| _albumId_    | _integer_   | _allow null, foreign key_ |
+| albumId     | integer   | allow null, foreign key |
 | imageUrl    | varchar   | not null              |
 | content     | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
-`userId` references users table, `albumId` references albums table
-`albumId` references future feature
-
+`userId` references users table, `albumId` references albums table, future feature
 
 ## comments - future feature
 
