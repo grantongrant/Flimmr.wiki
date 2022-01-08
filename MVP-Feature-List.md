@@ -19,7 +19,7 @@
 * Users can leave a comment from their profile page, and from a photo-view page.
 * Users can edit / delete a comment from their profile page, and from a photo-view page.
 
-4. Albums(future feature)
+## 4. Albums(future feature)
 * Users can access an albums page to CRUD albums.
 * Users can add / remove photos to /from albums from photo-view page.
 * Users can add / remove photos to / from albums from profile page.
