@@ -20,3 +20,14 @@
 | content     | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+## comments
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| imageId     | integer   | not null, foreign key |
+| comment     | text      | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
