@@ -8,3 +8,15 @@
 | hashedPassword | varchar(50)  | not null              |
 | createdAt      | timestamp    | not null              |
 | updatedAt      | timestamp    | not null              |
+
+## images
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| albumId     | integer   | not null, foreign key |
+| imageUrl    | varchar   | not null              |
+| content     | text      | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
