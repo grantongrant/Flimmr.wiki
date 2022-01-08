@@ -1,5 +1,7 @@
 # Welcome to Flimmr: a React Project wiki!
 
+Hei! Now you know how to greet people in Norwegian
+
 This example will be based off of [Flickr](Flickr.com).
 
 Flimmr, a Flickr clone, is a social media site where users can upload and share photos, create albums for those photos, and comment on photos.
