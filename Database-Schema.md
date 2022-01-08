@@ -45,3 +45,5 @@
 | title       | varchar   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+`userId` references users table
