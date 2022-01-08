@@ -34,6 +34,8 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
+`userId` references users table, `imageId` references images table
+
 ## albums
 
 | column name | data type | details               |
