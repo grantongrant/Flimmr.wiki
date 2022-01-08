@@ -3,6 +3,7 @@
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
+| name           | varchar(50)  | not null              |
 | username       | varchar(50)  | not null, unique      |
 | email          | varchar(255) | not null, unique      |
 | hashedPassword | varchar(50)  | not null              |
