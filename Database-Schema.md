@@ -21,6 +21,8 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
+`userId` references users table, `albumId` references albums table
+
 ## comments
 
 | column name | data type | details               |
