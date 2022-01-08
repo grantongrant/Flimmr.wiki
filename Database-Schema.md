@@ -15,7 +15,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
-| albumId     | integer   | not null, foreign key |
+| _albumId _    | _integer_   | _not null, foreign key_ |
 | imageUrl    | varchar   | not null              |
 | content     | text      | not null              |
 | createdAt   | timestamp | not null              |
