@@ -3,12 +3,12 @@
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
-| name           | varchar(50)  | not null              |
-| username       | varchar(50)  | not null, unique      |
-| email          | varchar(255) | not null, unique      |
-| hashedPassword | varchar(50)  | not null              |
-| createdAt      | timestamp    | not null              |
-| updatedAt      | timestamp    | not null              |
+| name           | varchar(30)  | not null              |
+| username       | varchar(30)  | not null, unique      |
+| email          | varchar(256) | not null, unique      |
+| hashedPassword | varbinary    | not null              |
+| createdAt      | datetime     | not null              |
+| updatedAt      | datetime     | not null              |
 
 ## images
 
@@ -19,8 +19,8 @@
 | albumId     | integer   | allow null, foreign key |
 | imageUrl    | varchar   | not null              |
 | content     | text      | not null              |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timestamp | not null              |
+| createdAt   | datetime  | not null              |
+| updatedAt   | datetime  | not null              |
 
 `userId` references users table, `albumId` references albums table, future feature
 
@@ -32,8 +32,8 @@
 | userId      | integer   | not null, foreign key |
 | imageId     | integer   | not null, foreign key |
 | comment     | text      | not null              |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timestamp | not null              |
+| createdAt   | datetime  | not null              |
+| updatedAt   | datetime  | not null              |
 
 `userId` references users table, `imageId` references images table
 
@@ -45,7 +45,7 @@
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
 | title       | varchar   | not null              |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timestamp | not null              |
+| createdAt   | datetime  | not null              |
+| updatedAt   | datetime  | not null              |
 
 `userId` references users table
