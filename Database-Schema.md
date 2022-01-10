@@ -18,7 +18,7 @@
 | userId      | integer   | not null, foreign key |
 | albumId     | integer   | allow null, foreign key |
 | imageUrl    | varchar   | not null              |
-| content     | text      | not null              |
+| description | text      | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
